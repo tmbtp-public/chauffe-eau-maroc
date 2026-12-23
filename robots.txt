@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://chauffe-eau.tmbtpstudio.com/sitemap.xml

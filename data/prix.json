@@ -1,0 +1,211 @@
+{
+  "releve": "23 décembre 2026",
+  "note": "Prix en dirhams (MAD) relevés le 23 décembre 2026 sur des pages publiques de revendeurs marocains. Les promotions changent vite : vérifiez la fiche avant de commander. Le prix barré est celui affiché avant remise sur la même page.",
+  "items": [
+    {
+      "modele": "Chauffe-eau électrique Bandini 50 L vertical",
+      "categorie": "electrique",
+      "prix": 549,
+      "enseigne": "Bricoma",
+      "releve": "23/12/2026",
+      "prix_barre": 1465
+    },
+    {
+      "modele": "Chauffe-eau électrique Bandini 80 L smart vertical",
+      "categorie": "electrique",
+      "prix": 1149,
+      "enseigne": "Bricoma",
+      "releve": "23/12/2026",
+      "prix_barre": 2500
+    },
+    {
+      "modele": "Chauffe-eau électrique Bandini 50 L smart vertical",
+      "categorie": "electrique",
+      "prix": 999,
+      "enseigne": "Bricoma",
+      "releve": "23/12/2026",
+      "prix_barre": 2200
+    },
+    {
+      "modele": "Chauffe-eau digital eco tactile 30 L",
+      "categorie": "electrique",
+      "prix": 1490,
+      "enseigne": "Bricoma",
+      "releve": "23/12/2026",
+      "prix_barre": 1899
+    },
+    {
+      "modele": "Chauffe-eau digital eco tactile 50 L",
+      "categorie": "electrique",
+      "prix": 1690,
+      "enseigne": "Bricoma",
+      "releve": "23/12/2026",
+      "prix_barre": 2099
+    },
+    {
+      "modele": "Chauffe-eau digital eco tactile 80 L",
+      "categorie": "electrique",
+      "prix": 1890,
+      "enseigne": "Bricoma",
+      "releve": "23/12/2026",
+      "prix_barre": 2499
+    },
+    {
+      "modele": "Chauffe-eau électrique Zanussi 30 L",
+      "categorie": "electrique",
+      "prix": 1329,
+      "enseigne": "Bricoma",
+      "releve": "23/12/2026",
+      "prix_barre": 1499
+    },
+    {
+      "modele": "Chauffe-eau électrique Zanussi 80 L",
+      "categorie": "electrique",
+      "prix": 1699,
+      "enseigne": "Bricoma",
+      "releve": "23/12/2026",
+      "prix_barre": 1899
+    },
+    {
+      "modele": "Chauffe-eau Zanussi 100 L",
+      "categorie": "electrique",
+      "prix": 1899,
+      "enseigne": "Bricoma",
+      "releve": "23/12/2026",
+      "prix_barre": 2099
+    },
+    {
+      "modele": "Chauffe-eau électrique REC ECO 50 L vertical 1 800 W",
+      "categorie": "electrique",
+      "prix": 1689,
+      "enseigne": "Bricoma",
+      "releve": "23/12/2026",
+      "prix_barre": 1799
+    },
+    {
+      "modele": "Chauffe-eau électrique REC ECO 80 L vertical 1 800 W",
+      "categorie": "electrique",
+      "prix": 1899,
+      "enseigne": "Bricoma",
+      "releve": "23/12/2026",
+      "prix_barre": 2099
+    },
+    {
+      "modele": "Chauffe-eau électrique REC ECO 100 L vertical 1 800 W",
+      "categorie": "electrique",
+      "prix": 2190,
+      "enseigne": "Bricoma",
+      "releve": "23/12/2026",
+      "prix_barre": 2349
+    },
+    {
+      "modele": "Chauffe-eau électrique 80 L Bosch",
+      "categorie": "electrique",
+      "prix": 2279,
+      "enseigne": "Electroplanet",
+      "releve": "23/12/2026"
+    },
+    {
+      "modele": "Chauffe-eau électrique Ariston PRO1 R 50",
+      "categorie": "electrique",
+      "prix": 1619,
+      "enseigne": "Electroplanet",
+      "releve": "23/12/2026"
+    },
+    {
+      "modele": "Chauffe-eau à gaz Taurus River 6 L",
+      "categorie": "gaz",
+      "prix": 1390,
+      "enseigne": "Bricoma",
+      "releve": "23/12/2026",
+      "prix_barre": 1449
+    },
+    {
+      "modele": "Chauffe-eau à gaz Taurus River 10 L",
+      "categorie": "gaz",
+      "prix": 1690,
+      "enseigne": "Bricoma",
+      "releve": "23/12/2026",
+      "prix_barre": 2390
+    },
+    {
+      "modele": "Chauffe-eau à gaz Zanussi 6 L",
+      "categorie": "gaz",
+      "prix": 1599,
+      "enseigne": "Bricoma",
+      "releve": "23/12/2026",
+      "prix_barre": 1699
+    },
+    {
+      "modele": "Chauffe-eau à gaz Zanussi 10 L",
+      "categorie": "gaz",
+      "prix": 1999,
+      "enseigne": "Bricoma",
+      "releve": "23/12/2026",
+      "prix_barre": 2299
+    },
+    {
+      "modele": "Chauffe-eau à gaz HydroSoft 10 L",
+      "categorie": "gaz",
+      "prix": 1729,
+      "enseigne": "Marjane Mall",
+      "releve": "23/12/2026",
+      "prix_barre": 1850
+    },
+    {
+      "modele": "Chauffe-eau à gaz automatique Uniontech 6 L/min",
+      "categorie": "gaz",
+      "prix": 1990,
+      "enseigne": "Marjane Mall",
+      "releve": "23/12/2026"
+    },
+    {
+      "modele": "Chauffe-eau instantané Megalife ml-RC-5.5KW-220V",
+      "categorie": "instantane",
+      "prix": 1349,
+      "enseigne": "Bricoma",
+      "releve": "23/12/2026",
+      "prix_barre": 1679
+    },
+    {
+      "modele": "Chauffe-eau instantané Megalife ml-RC-7.0KW-220V",
+      "categorie": "instantane",
+      "prix": 1749,
+      "enseigne": "Bricoma",
+      "releve": "23/12/2026",
+      "prix_barre": 2159
+    },
+    {
+      "modele": "Chauffe-eau instantané Megalife ml-JNE3-09KW-380V",
+      "categorie": "instantane",
+      "prix": 3599,
+      "enseigne": "Bricoma",
+      "releve": "23/12/2026",
+      "prix_barre": 3999
+    },
+    {
+      "modele": "Chauffe-eau instantané Megalife ml-JNE3-12KW-380V",
+      "categorie": "instantane",
+      "prix": 4159,
+      "enseigne": "Bricoma",
+      "releve": "23/12/2026",
+      "prix_barre": 4585
+    },
+    {
+      "modele": "Chauffe-eau instantané Megalife ml-JNE3-18KW-380V",
+      "categorie": "instantane",
+      "prix": 4589,
+      "enseigne": "Bricoma",
+      "releve": "23/12/2026",
+      "prix_barre": 5329
+    },
+    {
+      "modele": "Chauffe-eau instantané Megalife ml-JNE3-24KW-380V",
+      "categorie": "instantane",
+      "prix": 5259,
+      "enseigne": "Bricoma",
+      "releve": "23/12/2026",
+      "prix_barre": 5975
+    }
+  ]
+}
